@@ -1,11 +1,11 @@
 squares = set()
-coords=[]
+coords = set()
 with open(f"input.txt") as fp:
     data = fp.read().splitlines()
 for i in range(len(data)):
     for j in range(len(data[i])):
         if data[i][j] == '#':
-            coords.append((j,i))
+            coords.add((j,i))
 for i in coords:
     for j in coords:
         if j > i:
